@@ -1,0 +1,240 @@
+/* =========== CSS Reset =========== */
+/* ================================= */
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+    display: block;
+}
+body {
+    line-height: 1;
+}
+ol,
+ul {
+    list-style: none;
+}
+blockquote,
+q {
+    quotes: none;
+}
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+    content: "";
+    content: none;
+}
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/* ===================================== */
+/* ===================================== */
+/* =========== Global Styles =========== */
+/* ===================================== */
+/* ===================================== */
+:root {
+    --primary-100: #e0f0ff;
+    --primary-200: #b3d8ff;
+    --primary-300: #80bfff;
+    --primary-400: #4da6ff;
+    --primary-500: #007bff; /* base color */
+    --primary-600: #006fe6;
+    --primary-700: #0063cc;
+    --primary-800: #0057b3;
+    --primary-900: #004b99;
+
+    --success-100: #e6f4ea;
+    --success-200: #bfe0c8;
+    --success-300: #99cc9f;
+    --success-400: #73b87d;
+    --success-500: #28a745; /* base color */
+    --success-600: #23913d;
+    --success-700: #1e7c36;
+    --success-800: #18672e;
+    --success-900: #135327;
+
+    --info-100: #e1f1f5;
+    --info-200: #b3d9e1;
+    --info-300: #80bfd0;
+    --info-400: #4da5bf;
+    --info-500: #17a2b8; /* base color */
+    --info-600: #148ea0;
+    --info-700: #117a88;
+    --info-800: #0e6570;
+    --info-900: #0a5149;
+
+    --light-100: #ffffff;
+    --light-200: #fcfcfc;
+    --light-300: #f9f9fa;
+    --light-400: #f5f6f7;
+    --light-500: #f8f9fa; /* base color */
+    --light-600: #e9ecef;
+    --light-700: #dee2e6;
+    --light-800: #ced4da;
+    --light-900: #adb5bd;
+}
+
+h1 {
+    font-size: 1.5rem;
+}
+h2 {
+    font-size: 1.5rem;
+}
+h3 {
+    font-size: 1.17rem;
+}
+h4 {
+    font-size: 1rem;
+}
+h5 {
+    font-size: 0.83rem;
+}
+h6 {
+    font-size: 0.67rem;
+}
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    line-height: 1.4;
+}
+
+@media screen and (max-width: 640px) {
+    h2 {
+        font-size: 1.25rem;
+    }
+    p {
+        font-size: 0.83rem;
+    }
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    object-fit: cover;
+}
+
+/* =================== */
+/* ======= btn ======= */
+/* =================== */
+
+.btn {
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+    border: none;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+/* ===== success-btn ===== */
+/* ======================= */
+.btn.btn-success {
+    background-color: #28a745;
+    color: white;
+}
